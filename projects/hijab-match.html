@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hijab Match case study · Shanzay Chaudhry</title>
+  <meta name="description" content="How I scoped, built and tested Hijab Match, a phone web app that finds the hijab in your closet that goes with your outfit.">
+  <meta property="og:title" content="Hijab Match case study · Shanzay Chaudhry">
+  <meta property="og:description" content="How I scoped, built and tested a phone web app that finds the hijab in your closet that goes with your outfit.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://shanzayc.github.io/projects/hijab-match.html">
+  <meta property="og:image" content="https://shanzayc.github.io/images/og-card.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#fbf5ef">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23b03f66'/><text x='50' y='70' font-size='60' text-anchor='middle' fill='%23fbf5ef' font-family='Georgia,serif'>s</text></svg>">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=DM+Sans:opsz,wght@9..40,400..700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css?v=16">
+  <script>
+    (function () {
+      var t = localStorage.getItem("theme");
+      if (!t) t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+</head>
+
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav" id="top">
+    <div class="nav-inner">
+      <a href="../" class="logo">Shanzay Chaudhry</a>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span>
+      </button>
+      <nav id="nav-links" class="nav-links">
+        <a href="../#experience"><span class="nav-num">01</span>Experience</a>
+        <a href="../#projects"><span class="nav-num">02</span>Projects</a>
+        <a href="../#about"><span class="nav-num">03</span>About</a>
+        <a href="../#contact"><span class="nav-num">05</span>Contact</a>
+        <a href="../resume.pdf" class="btn btn-small" target="_blank" rel="noopener">Résumé ↗</a>
+        <button class="theme-toggle" type="button" aria-label="Switch to dark mode">
+          <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+          <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="cs-hero">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="container">
+        <a class="cs-back" href="../#projects">← All projects</a>
+        <p class="eyebrow"><span class="dot" aria-hidden="true"></span>Case study · Personal project</p>
+        <h1>Hijab <em>Match</em></h1>
+        <p class="lede">
+          A phone web app that finds the hijab in your own closet that goes with your outfit. Photograph the
+          outfit, tap its colours, and it ranks your hijabs with a reason for each. Every photo stays on your phone.
+        </p>
+        <div class="hero-actions">
+          <a href="https://shanzayc.github.io/hijab-match/" class="btn" target="_blank" rel="noopener">Try it ↗</a>
+          <a href="https://github.com/shanzayc/hijab-match" class="btn btn-ghost" target="_blank" rel="noopener">Code ↗</a>
+        </div>
+
+        <dl class="cs-facts">
+          <div><dt>Role</dt><dd>Solo project: scope, design and testing</dd></div>
+          <div><dt>Built with</dt><dd>JavaScript, HTML Canvas, GitHub Pages</dd></div>
+          <div><dt>Status</dt><dd>Live, tested in two rounds</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <div class="container cs-body">
+
+      <section class="cs-section">
+        <header><span class="label">01</span><h2>The problem</h2></header>
+        <div class="cs-content">
+          <p>
+            Growing up, I always wore a black hijab. It went with everything, but it was also a way to hide.
+            I wanted to build something for girls who want to wear more than black and feel confident doing it.
+          </p>
+          <p>
+            The hard part of choosing isn't owning enough hijabs. It's knowing which one in your closet pulls an
+            outfit together, especially with patterns, mixed colours or a colour you wouldn't normally try.
+          </p>
+        </div>
+      </section>
+
+      <section class="cs-section">
+        <header><span class="label">02</span><h2>Scope</h2></header>
+        <div class="cs-content">
+          <p>
+            I compared two ideas before starting: this one and a halal ingredient scanner. The scanner depended
+            on incomplete product data and on religious rulings that software shouldn't be making. Hijab Match
+            could be fully built and tested by me, so I chose it.
+          </p>
+          <ul class="cs-list">
+            <li><strong>Requirements first:</strong> 12 requirements, each marked Must or Should, split into an MVP and a later roadmap.</li>
+            <li><strong>A build plan</strong> and a risk table, with inconsistent lighting flagged as a risk up front.</li>
+            <li><strong>Accounts deferred on purpose</strong> so photos never leave the phone. No sign-up, no server.</li>
+            <li><strong>A decision log</strong> recording each trade-off and why I made it.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="cs-section">
+        <header><span class="label">03</span><h2>How it works</h2></header>
+        <div class="cs-content">
+          <p>
+            Photograph each hijab once and tap the fabric. The app reads its colour and suggests a name. Then
+            photograph an outfit, tap up to 3 pieces, and every hijab is scored with colour rules and grouped
+            into 3, 2 or 1 stars, each with a reason.
+          </p>
+          <div class="cs-phones">
+            <figure>
+              <img src="../images/hijab-match/closet.jpg" alt="The closet screen: a grid of saved hijabs, each with its colour" loading="lazy" width="600" height="1218">
+              <figcaption>1. Build your closet once.</figcaption>
+            </figure>
+            <figure>
+              <img src="../images/hijab-match/pick-colours.jpg" alt="An outfit photo with three pieces tapped: grey, charcoal and red" loading="lazy" width="600" height="1218">
+              <figcaption>2. Tap up to 3 colours in the outfit.</figcaption>
+            </figure>
+            <figure>
+              <img src="../images/hijab-match/results.jpg" alt="Results grouped into 3, 2 and 1 stars, each hijab with a reason" loading="lazy" width="600" height="1218">
+              <figcaption>3. See every hijab ranked, with a reason.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="cs-section">
+        <header><span class="label">04</span><h2>Key decisions</h2></header>
+        <div class="cs-content">
+          <h3>Measuring colour the way people see it</h3>
+          <p>
+            My original plan used the simple distance formula for colour difference. With it, navy came out closer
+            to burgundy than to royal blue, which would have broken matching for some of the most common hijab
+            colours. I switched to CIEDE2000, the standard used for paint, fabric dye and printing, and checked my
+            version against 14 published reference values. All 14 matched.
+          </p>
+
+          <h3>A zoom view for tiny details</h3>
+          <p>
+            On a white dress with small blue dots, tapping a dot still read as white, because a normal tap keeps
+            the most common colour in a small circle. Normal taps should stay forgiving of shadows and folds, so
+            instead of changing them I added a zoom view where a tap keeps the exact colour under your finger.
+          </p>
+
+          <h3>Fixing indoor lighting by hand</h3>
+          <p>
+            Under warm lamps, my olive hijab was saved as cream and a chartreuse drape read as camel. Automatic
+            white balance assumes a photo averages out to grey, which fails when a colourful outfit fills the
+            frame. So <strong>Fix lighting</strong> asks you to tap one thing that should be white, and corrects
+            every colour from that.
+          </p>
+        </div>
+      </section>
+
+      <section class="cs-section">
+        <header><span class="label">05</span><h2>Testing</h2></header>
+        <div class="cs-content">
+          <p>
+            I tested with my own 15 hijabs. For each outfit, I wrote down which hijab I'd actually wear
+            <strong>before</strong> looking at the results, then judged the app's top pick as My choice, Would
+            consider or Wrong. The target, set before testing: the top pick passes for at least 80% of outfits.
+          </p>
+          <div class="cs-callout">
+            <span class="label">What round 1 showed</span>
+            <p>
+              The top pick passed 9 of 9 outfits, so the target was met. But about 3 hijabs per outfit that I'd
+              never wear still got 2 or 3 stars, and almost every hijab got at least 1 star. The target measured
+              the wrong thing: the app was only confirming the obvious. So I made cutting unwanted suggestions the goal.
+            </p>
+          </div>
+          <p>I grouped my notes into patterns and changed the rules to match:</p>
+          <div class="table-wrap">
+            <table class="cs-table">
+              <thead><tr><th>Pattern in my notes</th><th>What I changed</th></tr></thead>
+              <tbody>
+                <tr><td>Bright hijabs suggested with muted outfits</td><td>A hijab can't be much brighter than the piece it matches</td></tr>
+                <tr><td>Navy and brown treated like bold colours</td><td>Dark muted colours count as neutrals, and neutrals must echo something in the outfit</td></tr>
+                <tr><td>Teal and orange suggested together</td><td>Opposite colours are capped at 2 stars</td></tr>
+                <tr><td>Olive read as cream, chartreuse as camel</td><td>New Fix lighting button</td></tr>
+                <tr><td>Tiny zoom marks, no undo in zoom</td><td>Bigger marks, tap a mark again to remove it</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>
+            I turned the 9 round 1 outfits into automated tests, so every rule change is checked against what I
+            actually said. Then round 2 added 4 new outfits the rules were never tuned on.
+          </p>
+        </div>
+      </section>
+
+      <section class="cs-section">
+        <header><span class="label">06</span><h2>Results</h2></header>
+        <div class="cs-content">
+          <div class="cs-stats">
+            <div class="cs-stat"><b>4 of 4</b><span>new outfits where the top pick was the hijab I'd have chosen myself</span></div>
+            <div class="cs-stat"><b>~3 → under 1</b><span>hijabs per outfit in the results that I wouldn't wear</span></div>
+            <div class="cs-stat"><b>7 of 8</b><span>round 2 outfits where the top pick was my own choice, up from 4 of 9</span></div>
+          </div>
+          <div class="table-wrap">
+            <table class="cs-table">
+              <thead><tr><th>Measure</th><th>Round 1</th><th>Round 2</th><th>New outfits only</th></tr></thead>
+              <tbody>
+                <tr><td>Outfits tested</td><td class="num">9</td><td class="num">8</td><td class="num">4</td></tr>
+                <tr><td>Top pick: My choice</td><td class="num">4</td><td class="num hi">7</td><td class="num hi">4</td></tr>
+                <tr><td>Top pick: Wrong</td><td class="num">0</td><td class="num">0</td><td class="num">0</td></tr>
+                <tr><td>Hijabs I wouldn't wear in results</td><td class="num">23</td><td class="num hi">7</td><td class="num">3</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>
+            The app now narrows the closet down instead of approving everything. For a hot pink dress it marked
+            11 of 15 hijabs as not a match.
+          </p>
+        </div>
+      </section>
+
+      <section class="cs-section">
+        <header><span class="label">07</span><h2>What's next</h2></header>
+        <div class="cs-content">
+          <ul class="cs-list">
+            <li><strong>Black is too generous.</strong> It gets 2 stars with every outfit as a safe fallback, which is too much for colourful outfits. The fix would be to keep that only for outfits with black or mostly neutrals.</li>
+            <li><strong>More testers.</strong> 17 outfit tests judged only by me show it works for my closet and taste, not for everyone. Testing with other people is the biggest gap.</li>
+          </ul>
+          <p>
+            The full write-ups are in the repo:
+            <a href="https://github.com/shanzayc/hijab-match/blob/main/DECISIONS.md" target="_blank" rel="noopener">decisions</a> and
+            <a href="https://github.com/shanzayc/hijab-match/blob/main/TESTING.md" target="_blank" rel="noopener">testing</a>.
+          </p>
+          <div class="cs-next">
+            <p><span class="label">Next case study</span><a class="cs-next-title" href="posture-coach.html">Ergonomic Posture Coach →</a></p>
+            <a href="https://shanzayc.github.io/hijab-match/" class="btn" target="_blank" rel="noopener">Try Hijab Match ↗</a>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="cs-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> Shanzay Chaudhry · <a href="mailto:shanzayc@outlook.com">shanzayc@outlook.com</a></p>
+      <a href="../">Back to home ↑</a>
+    </div>
+  </footer>
+
+  <script src="../script.js?v=16"></script>
+</body>
+</html>

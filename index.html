@@ -20,7 +20,14 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=DM+Sans:opsz,wght@9..40,400..700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=13">
+  <link rel="stylesheet" href="style.css?v=16">
+  <script>
+    (function () {
+      var t = localStorage.getItem("theme");
+      if (!t) t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
 </head>
 
 <body>
@@ -38,6 +45,10 @@
         <a href="#about"><span class="nav-num">03</span>About</a>
         <a href="#contact"><span class="nav-num">05</span>Contact</a>
         <a href="resume.pdf" class="btn btn-small" target="_blank" rel="noopener">Résumé ↗</a>
+        <button class="theme-toggle" type="button" aria-label="Switch to dark mode">
+          <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+          <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        </button>
       </nav>
     </div>
   </header>
@@ -60,6 +71,7 @@
             <a href="#projects" class="btn">View projects →</a>
             <a href="resume.pdf" class="btn btn-ghost" target="_blank" rel="noopener">Résumé ↗</a>
           </div>
+          <p class="looking"><span class="dot dot-live" aria-hidden="true"></span>Open to co-op roles in project management and data analysis</p>
         </div>
 
         <div class="hero-photo">
@@ -164,7 +176,7 @@
         <div class="projects">
           <article class="project project-feature">
             <div class="project-shot shot-rose shot-phone">
-              <img src="images/hijab-match.jpg" alt="Hijab Match app on a phone" loading="lazy">
+              <img src="images/hijab-match.jpg" alt="Hijab Match results: hijabs grouped into 3, 2 and 1 stars, each with a reason" loading="lazy">
             </div>
             <div class="project-body">
               <p class="project-meta">Featured · 2026</p>
@@ -182,6 +194,7 @@
                 <li>JavaScript</li><li>HTML Canvas</li><li>Colour science</li><li>User testing</li>
               </ul>
               <div class="project-links">
+                <a href="projects/hijab-match.html">Case study →</a>
                 <a href="https://shanzayc.github.io/hijab-match/" target="_blank" rel="noopener">Try it ↗</a>
                 <a href="https://github.com/shanzayc/hijab-match" target="_blank" rel="noopener">Code ↗</a>
               </div>
@@ -206,6 +219,7 @@
                 <li>TensorFlow.js</li><li>MediaPipe</li><li>JavaScript</li>
               </ul>
               <div class="project-links">
+                <a href="projects/posture-coach.html">Case study →</a>
                 <a href="https://shanzayc.github.io/ergonomic-posture-coach/" target="_blank" rel="noopener">Try it ↗</a>
                 <a href="https://github.com/shanzayc/ergonomic-posture-coach" target="_blank" rel="noopener">Code ↗</a>
               </div>
@@ -351,6 +365,6 @@
     </section>
   </main>
 
-  <script src="script.js?v=13"></script>
+  <script src="script.js?v=16"></script>
 </body>
 </html>
