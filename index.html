@@ -9,13 +9,12 @@
   <meta property="og:description" content="Computer Science student at Carleton University. Projects, experience and how to reach me.">
   <meta property="og:image" content="https://shanzayc.github.io/profilephoto.jpg">
   <meta name="theme-color" content="#fbf5ef">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='48' fill='%23c2456e'/><text x='50' y='68' font-size='54' text-anchor='middle' fill='%23fbf5ef' font-family='Georgia,serif'>s</text></svg>">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23b03f66'/><text x='50' y='70' font-size='60' text-anchor='middle' fill='%23fbf5ef' font-family='Georgia,serif'>s</text></svg>">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=DM+Sans:opsz,wght@9..40,400..700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=3">
-  <script>document.documentElement.classList.add("js");</script>
+  <link rel="stylesheet" href="style.css?v=9">
 </head>
 
 <body>
@@ -23,16 +22,16 @@
 
   <header class="nav" id="top">
     <div class="nav-inner">
-      <a href="#top" class="logo">shanzay<span>.</span></a>
+      <a href="#top" class="logo">Shanzay Chaudhry</a>
       <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
         <span></span><span></span>
       </button>
       <nav id="nav-links" class="nav-links">
-        <a href="#about">About</a>
-        <a href="#experience">Experience</a>
-        <a href="#projects">Projects</a>
-        <a href="#contact">Contact</a>
-        <a href="resume.pdf" class="btn btn-small" target="_blank" rel="noopener">Résumé</a>
+        <a href="#experience"><span class="nav-num">01</span>Experience</a>
+        <a href="#projects"><span class="nav-num">02</span>Projects</a>
+        <a href="#about"><span class="nav-num">03</span>About</a>
+        <a href="#contact"><span class="nav-num">05</span>Contact</a>
+        <a href="resume.pdf" class="btn btn-small" target="_blank" rel="noopener">Résumé ↗</a>
       </nav>
     </div>
   </header>
@@ -41,82 +40,24 @@
 
     <!-- HERO -->
     <section class="hero">
-      <div class="blob blob-1" aria-hidden="true"></div>
-      <div class="blob blob-2" aria-hidden="true"></div>
-
+      <div class="hero-grid-bg" aria-hidden="true"></div>
       <div class="container hero-grid">
-        <div class="hero-text reveal">
-          <p class="eyebrow">hi there, I'm</p>
+        <div class="hero-text">
+          <p class="eyebrow"><span class="dot" aria-hidden="true"></span>Computer Science · Carleton University</p>
           <h1>Shanzay <em>Chaudhry</em></h1>
           <p class="lede">
-            I study Computer Science at Carleton University in Ottawa. I like turning messy data
-            and everyday problems into tools people actually use.
+            I'm a Computer Science student in the AI and Machine Learning stream, with a minor in Math.
+            I just spent 8 months as an AI Data Analyst co-op at the Naval Engineering Test Establishment,
+            where I rebuilt the 3D printing team's request tracker and built a performance dashboard for ship inspectors.
           </p>
           <div class="hero-actions">
-            <a href="#projects" class="btn">See my work</a>
-            <a href="#contact" class="btn btn-ghost">Say hello</a>
+            <a href="#projects" class="btn">View projects →</a>
+            <a href="resume.pdf" class="btn btn-ghost" target="_blank" rel="noopener">Résumé ↗</a>
           </div>
-          <ul class="hero-meta">
-            <li><span aria-hidden="true">📍</span> Ottawa, ON</li>
-            <li><span aria-hidden="true">🎓</span> BCS Honours, Co-op · AI &amp; ML stream</li>
-          </ul>
         </div>
 
-        <div class="hero-photo reveal">
-          <div class="photo-frame">
-            <img src="profilephoto.jpg" alt="Shanzay smiling" width="828" height="1104">
-          </div>
-          <span class="sticker sticker-1">data + people</span>
-          <span class="sticker sticker-2"><span aria-hidden="true">✿</span> women in cs</span>
-        </div>
-      </div>
-    </section>
-
-    <!-- ABOUT -->
-    <section class="section" id="about">
-      <div class="container about-grid">
-        <div class="reveal">
-          <p class="label">01 · about</p>
-          <h2>A bit about me</h2>
-          <p>
-            I was born in Pakistan and now live in Ottawa, where I'm doing a Computer Science degree
-            in the AI and Machine Learning stream with a minor in Math.
-          </p>
-          <p>
-            My first co-op was at the Naval Engineering Test Establishment. That's where I found the part
-            of tech I like most: taking raw data and making it into something a team can act on, like a
-            dashboard, a tracker or a clear answer to "how accurate is this, really?"
-          </p>
-          <p>
-            Outside of work I build small apps for problems I actually have, like picking a hijab to match
-            my outfit or fixing how I sit at my laptop.
-          </p>
-        </div>
-
-        <div class="reveal">
-          <p class="label">off the clock</p>
-          <ul class="fun-grid">
-            <li class="fun fun-rose">
-              <span class="fun-emoji" aria-hidden="true">🍳</span>
-              <h3>Cooking</h3>
-              <p>Always trying a new recipe. I even built an app that writes them.</p>
-            </li>
-            <li class="fun fun-sage">
-              <span class="fun-emoji" aria-hidden="true">🏃‍♀️</span>
-              <h3>Running</h3>
-              <p>My favourite way to get outside and reset.</p>
-            </li>
-            <li class="fun fun-lilac">
-              <span class="fun-emoji" aria-hidden="true">🎬</span>
-              <h3>Movies</h3>
-              <p>Always up for a movie night. Ask me for a recommendation.</p>
-            </li>
-            <li class="fun fun-butter">
-              <span class="fun-emoji" aria-hidden="true">🇵🇰</span>
-              <h3>Born in Pakistan</h3>
-              <p>Now based in Ottawa, Canada.</p>
-            </li>
-          </ul>
+        <div class="hero-photo">
+          <img src="profilephoto.jpg" alt="Shanzay Chaudhry" width="828" height="1104">
         </div>
       </div>
     </section>
@@ -124,17 +65,19 @@
     <!-- EXPERIENCE -->
     <section class="section section-tint" id="experience">
       <div class="container">
-        <p class="label reveal">02 · experience</p>
-        <h2 class="reveal">Where I've worked</h2>
+        <div class="section-head">
+          <span class="label">01</span><span class="label">Experience</span><span class="rule" aria-hidden="true"></span>
+        </div>
+        <h2>Where I've worked</h2>
 
         <ol class="timeline">
-          <li class="job reveal">
+          <li class="job">
             <div class="job-head">
               <div>
                 <h3>AI Data Analyst Intern</h3>
                 <p class="job-org">Weir Canada · Naval Engineering Test Establishment</p>
               </div>
-              <span class="job-date">May 2026 – Dec 2026</span>
+              <span class="job-date">May 2026 - Dec 2026</span>
             </div>
             <ul class="job-points">
               <li>Rebuilt the 3D printing cell's request tracker in Excel VBA. Version 2.0 is used every day by the 5-person team, and they can add form fields themselves without a developer.</li>
@@ -143,17 +86,17 @@
               <li>Measured how accurately an AI tool places defects on each ship, against 7,000+ human-corrected records.</li>
             </ul>
             <ul class="tags">
-              <li>Excel VBA</li><li>Power Query</li><li>Dashboards</li><li>AI quality review</li>
+              <li>Excel VBA</li><li>Power Query</li><li>Dashboards</li><li>Data quality</li>
             </ul>
           </li>
 
-          <li class="job reveal">
+          <li class="job">
             <div class="job-head">
               <div>
                 <h3>Undergraduate Teaching Assistant</h3>
                 <p class="job-org">Carleton University</p>
               </div>
-              <span class="job-date">Sep 2025 – Apr 2026</span>
+              <span class="job-date">Sep 2025 - Apr 2026</span>
             </div>
             <ul class="job-points">
               <li>Graded labs and assignments for a 400+ student programming course.</li>
@@ -161,16 +104,16 @@
             </ul>
           </li>
 
-          <li class="job reveal">
+          <li class="job">
             <div class="job-head">
               <div>
                 <h3>Sales Associate</h3>
                 <p class="job-org">Pandora</p>
               </div>
-              <span class="job-date">Nov 2024 – Present</span>
+              <span class="job-date">Nov 2024 - Present</span>
             </div>
             <ul class="job-points">
-              <li>Help customers choose jewelry and consistently meet sales goals.</li>
+              <li>Help customers choose jewelry and meet sales goals.</li>
               <li>Kept on as a permanent associate after my seasonal contract.</li>
             </ul>
           </li>
@@ -181,17 +124,18 @@
     <!-- PROJECTS -->
     <section class="section" id="projects">
       <div class="container">
-        <p class="label reveal">03 · projects</p>
-        <h2 class="reveal">Things I've built</h2>
-        <p class="section-intro reveal">Small products for real problems, each tested against what I wanted it to do.</p>
+        <div class="section-head">
+          <span class="label">02</span><span class="label">Projects</span><span class="rule" aria-hidden="true"></span>
+        </div>
+        <h2>Things I've built</h2>
 
         <div class="projects">
-          <article class="project project-feature reveal">
+          <article class="project project-feature">
             <div class="project-shot shot-rose shot-phone">
-              <img src="images/hijab-match.jpg" alt="Hijab Match app on a phone" loading="lazy" onerror="this.remove()">
-              <span class="shot-placeholder" aria-hidden="true">🧕🏽</span>
+              <img src="images/hijab-match.jpg" alt="Hijab Match app on a phone" loading="lazy">
             </div>
             <div class="project-body">
+              <p class="project-meta">Featured · 2026</p>
               <h3>Hijab Match</h3>
               <p>
                 A phone web app that picks which hijab in your closet best matches an outfit photo.
@@ -199,11 +143,11 @@
                 who want to wear more than black and feel confident doing it.
               </p>
               <p class="result">
-                <strong>Result:</strong> the top pick matched my own choice on 4 of 4 new outfits, and
-                unwanted suggestions fell from about 3 per outfit to under 1.
+                <strong>Testing:</strong> on 4 new outfits, the top pick was the hijab I would have chosen
+                myself every time. Suggestions I wouldn't wear dropped from about 3 per outfit to under 1.
               </p>
               <ul class="tags">
-                <li>JavaScript</li><li>HTML Canvas</li><li>Colour science</li><li>Product testing</li>
+                <li>JavaScript</li><li>HTML Canvas</li><li>Colour science</li><li>User testing</li>
               </ul>
               <div class="project-links">
                 <a href="https://shanzayc.github.io/hijab-match/" target="_blank" rel="noopener">Try it ↗</a>
@@ -212,19 +156,19 @@
             </div>
           </article>
 
-          <article class="project reveal">
+          <article class="project">
             <div class="project-shot shot-sage">
-              <img src="images/posture-coach.jpg" alt="Ergonomic Posture Coach start screen" loading="lazy" onerror="this.remove()">
-              <span class="shot-placeholder" aria-hidden="true">🧘‍♀️</span>
+              <img src="images/posture-coach.jpg" alt="Ergonomic Posture Coach start screen" loading="lazy">
             </div>
             <div class="project-body">
+              <p class="project-meta">Computer vision · 2026</p>
               <h3>Ergonomic Posture Coach</h3>
               <p>
                 A webcam posture coach that runs fully in your browser and names what's wrong, like
                 leaning in, slumping or head forward. No video ever leaves your laptop.
               </p>
               <p class="result">
-                <strong>Result:</strong> caught 25 of 25 bad postures on fresh trials, with 5 false alarms in 30 normal movements.
+                <strong>Testing:</strong> caught 25 of 25 bad postures on fresh trials, with 5 false alarms in 30 normal movements.
               </p>
               <ul class="tags">
                 <li>TensorFlow.js</li><li>MediaPipe</li><li>JavaScript</li>
@@ -236,44 +180,25 @@
             </div>
           </article>
 
-          <article class="project reveal">
-            <div class="project-shot shot-lilac">
-              <img src="images/tv-genre.jpg" alt="TV Genre Classification results" loading="lazy" onerror="this.remove()">
-              <span class="shot-placeholder" aria-hidden="true">📺</span>
+          <article class="project">
+            <div class="project-shot shot-blue">
+              <img src="images/studydeck.jpg" alt="StudyDeck flashcard deck view" loading="lazy">
             </div>
             <div class="project-body">
-              <h3>TV Genre Classification</h3>
+              <p class="project-meta">Web app · 2025</p>
+              <h3>StudyDeck</h3>
               <p>
-                Predicts a show or movie's genre from its description, trained on about 8,600 Netflix titles.
+                A flashcard app for studying with active recall. Make decks for each subject, add cards,
+                then quiz yourself and get a score at the end.
               </p>
               <p class="result">
-                <strong>How:</strong> a SQLite data pipeline, TF-IDF features and logistic regression, checked with precision, recall, F1 and a confusion matrix.
+                <strong>How:</strong> React front end with Firebase for sign-in and storage, deployed on AWS with S3 and CloudFront.
               </p>
               <ul class="tags">
-                <li>Python</li><li>scikit-learn</li><li>SQLite</li>
+                <li>React</li><li>Firebase</li><li>AWS S3</li><li>CloudFront</li>
               </ul>
               <div class="project-links">
-                <a href="https://github.com/shanzayc/tv-genre-classification" target="_blank" rel="noopener">Code ↗</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="project reveal">
-            <div class="project-shot shot-butter">
-              <img src="images/whisk-it-up.jpg" alt="Whisk It Up recipe generator" loading="lazy" onerror="this.remove()">
-              <span class="shot-placeholder" aria-hidden="true">🥘</span>
-            </div>
-            <div class="project-body">
-              <h3>Whisk It Up</h3>
-              <p>
-                Tell it your ingredients, time, cuisine and skill level, and it writes a recipe for you, streamed live from an AI model.
-              </p>
-              <ul class="tags">
-                <li>React</li><li>Node.js</li><li>Express</li>
-              </ul>
-              <div class="project-links">
-                <a href="https://whiskitup.netlify.app/" target="_blank" rel="noopener">Try it ↗</a>
-                <a href="https://github.com/shanzayc/recipe-generator-WhiskItUp" target="_blank" rel="noopener">Code ↗</a>
+                <a href="https://github.com/shanzayc/studydeck" target="_blank" rel="noopener">Code ↗</a>
               </div>
             </div>
           </article>
@@ -281,36 +206,87 @@
       </div>
     </section>
 
-    <!-- SKILLS -->
-    <section class="section section-tint" id="skills">
+    <!-- ABOUT -->
+    <section class="section section-tint" id="about">
       <div class="container">
-        <p class="label reveal">04 · toolbox</p>
-        <h2 class="reveal">What I work with</h2>
+        <div class="section-head">
+          <span class="label">03</span><span class="label">About</span><span class="rule" aria-hidden="true"></span>
+        </div>
+        <div class="about-grid">
+          <div>
+            <h2>A bit about me</h2>
+            <p>
+              I was born in Pakistan and now live in Ottawa. I got into computer science because I love
+              puzzles, which is probably also why my favourite thing to watch is a good crime or detective show.
+            </p>
+            <p>
+              At my co-op, the puzzles were real ones. A 3D printing tracker kept breaking in different ways,
+              and I traced every bug back to one cause and rebuilt that part. Inspectors couldn't see their own
+              performance, so I built them a dashboard. That's the work I like most: taking messy data and
+              turning it into something a team can act on.
+            </p>
+            <p>
+              Outside of work I build small apps for problems I actually have, like picking a hijab to match
+              my outfit or fixing how I sit at my laptop.
+            </p>
+          </div>
+
+          <div>
+            <p class="small-title">Off the clock</p>
+            <ul class="fun-grid">
+              <li class="fun fun-blue fun-wide">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-5-5"/></svg>
+                <h3>Crime and mystery TV</h3>
+                <p>Police shows, detective mysteries, anything with a case to solve. My favourite way to unwind.</p>
+              </li>
+              <li class="fun fun-rose">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></svg>
+                <h3>Cooking</h3>
+                <p>I like trying new recipes.</p>
+              </li>
+              <li class="fun fun-sage">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+                <h3>Running</h3>
+                <p>My way to get outside and reset.</p>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-head">
+          <span class="label">04</span><span class="label">Toolbox</span><span class="rule" aria-hidden="true"></span>
+        </div>
+        <h2>What I work with</h2>
 
         <div class="skills-grid">
-          <div class="skill-group reveal">
+          <div class="skill-group">
             <h3>Languages</h3>
             <ul class="chips">
               <li>Python</li><li>Java</li><li>JavaScript</li><li>SQL</li><li>VBA</li><li>C</li><li>C++</li><li>HTML/CSS</li>
             </ul>
           </div>
-          <div class="skill-group reveal">
+          <div class="skill-group">
             <h3>Data &amp; analysis</h3>
             <ul class="chips">
               <li>pandas</li><li>NumPy</li><li>scikit-learn</li><li>Excel &amp; Power Query</li><li>Tableau</li><li>Power BI</li>
             </ul>
           </div>
-          <div class="skill-group reveal">
+          <div class="skill-group">
             <h3>Building &amp; tools</h3>
             <ul class="chips">
-              <li>React</li><li>Node.js</li><li>TensorFlow.js</li><li>Git &amp; GitHub</li><li>AWS</li><li>GCP</li><li>Claude Code</li>
+              <li>React</li><li>Node.js</li><li>TensorFlow.js</li><li>Firebase</li><li>Git &amp; GitHub</li><li>AWS</li><li>GCP</li>
             </ul>
           </div>
-          <div class="skill-group reveal">
+          <div class="skill-group">
             <h3>Certifications</h3>
             <ul class="certs">
-              <li><span aria-hidden="true">☁️</span> AWS Certified Cloud Practitioner (2025)</li>
-              <li><span aria-hidden="true">📊</span> Deloitte Data Analytics Job Simulation, Forage (2025)</li>
+              <li>AWS Certified Cloud Practitioner (2025)</li>
+              <li>Deloitte Data Analytics Job Simulation, Forage (2025)</li>
             </ul>
           </div>
         </div>
@@ -318,28 +294,31 @@
     </section>
 
     <!-- CONTACT -->
-    <section class="section contact" id="contact">
-      <div class="container contact-card reveal">
-        <p class="label">05 · contact</p>
-        <h2>Let's chat <span aria-hidden="true">☕</span></h2>
-        <p>Whether it's a co-op role, a project idea or a movie recommendation, my inbox is open.</p>
-        <a class="contact-email" href="mailto:shanzayc@outlook.com">shanzayc@outlook.com</a>
-        <div class="contact-links">
-          <a href="https://www.linkedin.com/in/shanzaychaudhry/" target="_blank" rel="noopener" class="btn btn-ghost">LinkedIn ↗</a>
-          <a href="https://github.com/shanzayc" target="_blank" rel="noopener" class="btn btn-ghost">GitHub ↗</a>
-          <a href="resume.pdf" target="_blank" rel="noopener" class="btn">Résumé ↗</a>
+    <section class="contact" id="contact">
+      <div class="container contact-grid">
+        <div>
+          <div class="section-head">
+            <span class="label">05</span><span class="label">Contact</span><span class="rule" aria-hidden="true"></span>
+          </div>
+          <h2>Let's <em>talk.</em></h2>
+          <p>Email is the best way to reach me. I'm happy to chat about co-op roles, projects or anything on this page.</p>
         </div>
+
+        <ul class="contact-list">
+          <li><a href="mailto:shanzayc@outlook.com"><span class="cl-label">Email</span><span class="cl-value">shanzayc@outlook.com</span><span class="cl-arrow" aria-hidden="true">→</span></a></li>
+          <li><a href="https://www.linkedin.com/in/shanzaychaudhry/" target="_blank" rel="noopener"><span class="cl-label">LinkedIn</span><span class="cl-value">in/shanzaychaudhry</span><span class="cl-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://github.com/shanzayc" target="_blank" rel="noopener"><span class="cl-label">GitHub</span><span class="cl-value">github.com/shanzayc</span><span class="cl-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="resume.pdf" target="_blank" rel="noopener"><span class="cl-label">Résumé</span><span class="cl-value">PDF</span><span class="cl-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </div>
+
+      <div class="container footer-inner">
+        <p>© <span id="year">2026</span> Shanzay Chaudhry · Ottawa</p>
+        <a href="#top">Back to top ↑</a>
       </div>
     </section>
   </main>
 
-  <footer class="footer">
-    <div class="container footer-inner">
-      <p>© <span id="year">2026</span> Shanzay Chaudhry</p>
-      <a href="#top">Back to top ↑</a>
-    </div>
-  </footer>
-
-  <script src="script.js?v=3"></script>
+  <script src="script.js?v=9"></script>
 </body>
 </html>

@@ -1,5 +1,3 @@
-document.documentElement.classList.add("js");
-
 // Mobile menu
 const toggle = document.querySelector(".nav-toggle");
 const links = document.getElementById("nav-links");
@@ -21,20 +19,6 @@ const nav = document.querySelector(".nav");
 const onScroll = () => nav.classList.toggle("scrolled", window.scrollY > 8);
 onScroll();
 window.addEventListener("scroll", onScroll, { passive: true });
-
-// Fade sections in as they scroll into view
-const revealer = new IntersectionObserver(
-  (entries) => {
-    entries.forEach((entry) => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add("in");
-        revealer.unobserve(entry.target);
-      }
-    });
-  },
-  { threshold: 0.12, rootMargin: "0px 0px -40px 0px" }
-);
-document.querySelectorAll(".reveal").forEach((el) => revealer.observe(el));
 
 // Highlight the nav link for the section on screen
 const navLinks = [...document.querySelectorAll('.nav-links a[href^="#"]')];
